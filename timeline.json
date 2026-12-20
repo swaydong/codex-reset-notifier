@@ -1,4 +1,5 @@
 {
+  "calls": 1,
   "checked_week": "2026-W51",
   "cursor": [
     "rs_32aaa5b3585a831c29af2fb79725c5c714200333|reset_completed|global|",
@@ -9,7 +10,8 @@
     "rs_539c6ac5bf76ac2d9b12c9c8335729cf75833e6f|reset_completed|banked|",
     "rs_9158b269a427fffd78a7f655557bde1b72319d9e|reset_completed|global|"
   ],
-  "ready": false,
+  "day": "2026-12-20",
+  "ready": true,
   "timeline": [
     {
       "announced": "2026-12-20T06:21:11+08:00",
